@@ -1,0 +1,49 @@
+* {
+    margin: 0px;
+}
+
+/* .main{
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    border: 5px solid transparent;
+    border-radius: 50%;
+    border-image: linear-gradient(to right, #171755, #eb6e40) 1;
+    width: 350px;
+    height: 350px;
+  
+    margin: 100px;
+} */
+body {
+
+
+    height: 600px;
+}
+
+.main {
+
+    border: 10px solid transparent;
+    border-radius: 50%;
+
+    background:
+        linear-gradient(white, white) padding-box,
+        linear-gradient(90deg, #171755, #eb6e40) border-box;
+    display: flex;
+
+    align-items: center;
+    flex-direction: column;
+    width: 350px;
+    height: 350px;
+    margin-top: 120px;
+
+}
+
+.img {
+    margin-top: 30px;
+
+}
+
+.para {
+    width: 200px;
+    margin-top: 5px;
+}
